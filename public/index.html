@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Badshah Ka Wazir</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>👑 Badshah Ka Wazir 👑</h1>
+
+  <div id="menu">
+    <button id="createRoom">Create Room</button>
+    <input id="roomCode" placeholder="Enter Room Code" />
+    <input id="playerName" placeholder="Enter Your Name" />
+    <button id="joinRoom">Join Room</button>
+  </div>
+
+  <div id="game" class="hidden">
+    <h2>Room: <span id="roomDisplay"></span></h2>
+    <h3>Players:</h3>
+    <ul id="playerList"></ul>
+
+    <div id="roundSelect">
+      <label for="roundCount">Select Rounds:</label>
+      <select id="roundCount">
+        <option value="5">5</option>
+        <option value="10">10</option>
+        <option value="20">20</option>
+      </select>
+      <button id="setRounds">Set Rounds</button>
+    </div>
+
+    <button id="startGame">Start Game</button>
+
+    <div id="roles"></div>
+    <div id="guessSection"></div>
+    <div id="result"></div>
+    <div id="scoreboard"></div>
+
+    <div id="winnerScreen" class="hidden">
+      <h2>🏆 Final Winner 🏆</h2>
+      <ul id="winnerList"></ul>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

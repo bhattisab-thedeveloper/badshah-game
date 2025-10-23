@@ -1,0 +1,75 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #282a36, #1c1e26);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #ffcc00;
+}
+
+#menu, #game {
+  background: #3a3f51;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+input, button, select {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1em;
+}
+
+button {
+  background: #ffcc00;
+  color: #333;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #ffd633;
+}
+
+#playerList {
+  list-style: none;
+  padding: 0;
+}
+
+#playerList li {
+  background: #444b5a;
+  margin: 5px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+#roles, #guessSection, #result, #scoreboard, #winnerScreen {
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+#winnerScreen h2 {
+  color: #00ff99;
+}
+
+#winnerList li {
+  background: #555;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 1.1em;
+}
